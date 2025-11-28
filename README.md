@@ -16,7 +16,7 @@ Este documento explica los pasos necesarios para ejecutar correctamente el proye
 Descarga el proyecto en tu equipo:
 
 ```bash
-git clone https://github.com/tu-repo/aqui.git
+git clone https://github.com/BraMartinez/crypto-cartera.git
 ```
 
 Luego ingresa al directorio del proyecto:
@@ -153,7 +153,7 @@ Obtiene la lista completa de recargas.
 En la terminal podras ejecutar: 
 
 ```bash
-npm run seed
+npm run test
 ```
 
 ## Colección Postman
